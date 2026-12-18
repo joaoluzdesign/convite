@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A Jornada de 22/12</title>
+  <meta name="description" content="Uma quest para dois jogadores. Terça, 22/12, às 14h, em São Paulo.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#E3E1F9">
+
+  <!-- Prévia no WhatsApp: og:image precisa do endereço completo. Veja o README. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="A Jornada de 22/12">
+  <meta property="og:description" content="Uma quest para dois jogadores. Terça, 14h, São Paulo.">
+  <meta property="og:image" content="https://joaoluzdesign.github.io/jornada/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" as="image" type="image/webp" href="assets/img/hero-2.webp" fetchpriority="high">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Young+Serif&display=swap"></noscript>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="pagina">
+    <header class="hero">
+      <div class="topo">
+        <picture><source type="image/webp" srcset="assets/img/logo.webp"><img class="logo" src="assets/img/logo.png" width="320" height="320" alt="Capivara com folhinhas na cabeça, logo da jornada"></picture>
+        <p class="etiqueta">Terça, 14h · São Paulo</p>
+      </div>
+      <h1>A Jornada de&nbsp;22/12</h1>
+      <div class="fotos-soltas">
+        <picture class="solta solta-1"><source type="image/webp" srcset="assets/img/hero-1.webp"><img src="assets/img/hero-1.jpg" width="560" height="700" alt=""></picture>
+        <picture class="solta solta-3"><source type="image/webp" srcset="assets/img/hero-3.webp"><img src="assets/img/hero-3.jpg" width="560" height="700" alt=""></picture>
+        <picture class="solta solta-2"><source type="image/webp" srcset="assets/img/hero-2.webp"><img src="assets/img/hero-2.jpg" width="560" height="700" alt="" fetchpriority="high"></picture>
+      </div>
+      <p class="hero-sub">Uma quest para dois jogadores</p>
+      <a class="botao botao-noite" href="#fase-bras"><span>Começar a jornada</span><span class="bola"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M6.5 12.5 12 18l5.5-5.5"/></svg></span></a>
+    </header>
+
+    <section class="party" aria-labelledby="t-party">
+      <h2 class="titulo" id="t-party">Ficha da party</h2>
+      <ul class="fichas cai" id="party-fichas"></ul>
+    </section>
+
+    <section class="painel mapa-painel" aria-labelledby="t-mapa">
+      <h2 class="titulo" id="t-mapa">Mapa da jornada</h2>
+      <p class="mapa-nota">Os horários são uma previsão. O ritmo quem dita é a party.</p>
+      <div class="suspenso cai"><div class="verso" aria-hidden="true"></div><ol class="cartao mapa" id="mapa-lista"></ol></div>
+    </section>
+
+    <div id="destinos"></div>
+
+    <section class="painel pergunta" aria-labelledby="t-pergunta">
+      <h2 id="t-pergunta">Aceitas sair comigo?</h2>
+      <img class="capivara" src="assets/img/capivara.webp" width="517" height="474" alt="Capivara de olhinhos fechados, com folhinhas na cabeça" loading="lazy">
+      <div class="respostas" id="respostas"></div>
+    </section>
+  </main>
+
+  <noscript><p style="padding:24px;text-align:center">Ative o JavaScript para ver o mapa da jornada.</p></noscript>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

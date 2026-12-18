@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quest aceita! · A Jornada de 22/12</title>
+  <meta name="description" content="Contagem regressiva para terça, 22/12, às 14h, na Estação Brás.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1D0F2B">
+  <meta property="og:title" content="A Jornada de 22/12">
+  <meta property="og:description" content="Uma quest para dois jogadores. Terça, 14h, São Paulo.">
+  <meta property="og:image" content="https://joaoluzdesign.github.io/jornada/og-image.jpg">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Young+Serif&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Young+Serif&display=swap"></noscript>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="noite">
+  <main class="pagina confirmacao">
+    <picture><source type="image/webp" srcset="assets/img/logo.webp"><img class="logo" src="assets/img/logo.png" width="320" height="320" alt=""></picture>
+    <div class="suspenso">
+      <div class="verso" aria-hidden="true"></div>
+      <div class="cartao cartao-quest">
+        <h1>Quest aceita!</h1>
+        <p class="resposta-bloco" id="resposta-bloco" hidden>Sua resposta: <strong id="resposta"></strong></p>
+
+        <div class="contagem" id="contagem" role="timer" aria-label="Contagem regressiva até 22 de dezembro, 14h">
+          <p><b id="dias">00</b><span id="rotulo-dias">dias</span></p>
+          <p><b id="horas">00</b><span>horas</span></p>
+          <p><b id="minutos">00</b><span>minutos</span></p>
+          <p><b id="segundos">00</b><span>segundos</span></p>
+        </div>
+        <p class="chegou" id="chegou" hidden>É hoje! Te vejo no Brás às 14h.</p>
+
+        <a class="botao" id="agenda" href="https://calendar.google.com/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></svg><span>Save the date</span><span class="bola"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></a>
+        <p class="agenda-nota">Terça, 22/12, às 14h, na Estação Brás.<br>Abre no Google Agenda.</p>
+      </div>
+    </div>
+    <a class="voltar" href="index.html">Rever a jornada</a>
+    <p class="frase-final">tudo vai dar certo</p>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/countdown.js"></script>
+</body>
+</html>
