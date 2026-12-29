@@ -4,7 +4,7 @@ Convite em página única, mobile-first. HTML, CSS e JavaScript puros: sem build
 
 ## Publicação
 
-No ar em <https://joaoluzdesign.github.io/jornada/>, pelo GitHub Pages (*Settings → Pages*: branch `main`, pasta `/ (root)`). Cada envio para a `main` atualiza a página em um ou dois minutos.
+No ar em <https://joaoluzdesign.github.io/convite/>, pelo GitHub Pages (*Settings → Pages*: branch `main`, pasta `/ (root)`). Cada envio para a `main` atualiza a página em um ou dois minutos.
 
 Se mudar de conta ou de repositório, troque o endereço completo em `og:image`, no `index.html` e no `confirmado.html`. O WhatsApp precisa dele para mostrar a prévia e a guarda em cache: se ela sair errada, corrija e teste com `?v=2` no fim do link.
 
@@ -25,7 +25,7 @@ Se mudar de conta ou de repositório, troque o endereço completo em `og:image`,
 - **Cores, sombras e fontes:** variáveis no topo de `assets/css/style.css`. As cores de cada fase ficam nas classes `.tema-*`.
 - **Logo e favicon:** `assets/img/logo.*`, `favicon.png` e `apple-touch-icon.png`. A capivara recortada, com fundo transparente, está em `assets/img/capivara.webp`.
 
-A página não envia a resposta a ninguém: ela só aparece na tela de confirmação.
+As respostas do convite levam ao `confirmado.html`, a página de depois do encontro. As fotos do carrossel ficam em `assets/img/dia/` (`.webp` e `.jpg`, em 9:16) e a ordem delas, no próprio `confirmado.html`. A versão antiga, com a contagem regressiva, está no histórico do Git (commit `755c9fd`).
 
 ## Créditos das fotos
 

@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Quest aceita! · A Jornada de 22/12</title>
-  <meta name="description" content="Contagem regressiva para terça, 22/12, às 14h, na Estação Brás.">
+  <title>O futuro é muito bonito · A Jornada de 22/12</title>
+  <meta name="description" content="Não foi como planejado, mas o futuro é muito bonito.">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#1D0F2B">
   <meta property="og:title" content="A Jornada de 22/12">
   <meta property="og:description" content="Uma quest para dois jogadores. Terça, 14h, São Paulo.">
-  <meta property="og:image" content="https://joaoluzdesign.github.io/jornada/og-image.jpg">
+  <meta property="og:image" content="https://joaoluzdesign.github.io/convite/og-image.jpg">
   <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,31 +19,34 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="noite">
-  <main class="pagina confirmacao">
-    <picture><source type="image/webp" srcset="assets/img/logo.webp"><img class="logo" src="assets/img/logo.png" width="320" height="320" alt=""></picture>
-    <div class="suspenso">
-      <div class="verso" aria-hidden="true"></div>
-      <div class="cartao cartao-quest">
-        <h1>Quest aceita!</h1>
-        <p class="resposta-bloco" id="resposta-bloco" hidden>Sua resposta: <strong id="resposta"></strong></p>
+  <main class="pagina depois">
+    <header class="depois-topo">
+      <picture><source type="image/webp" srcset="assets/img/logo.webp"><img class="logo" src="assets/img/logo.png" width="320" height="320" alt=""></picture>
+      <h1>Não foi como planejado, <em>mas o futuro é muito bonito</em></h1>
+      <p>O garimpo foi no sebo. O banquete final, no Lado Burger.</p>
+    </header>
 
-        <div class="contagem" id="contagem" role="timer" aria-label="Contagem regressiva até 22 de dezembro, 14h">
-          <p><b id="dias">00</b><span id="rotulo-dias">dias</span></p>
-          <p><b id="horas">00</b><span>horas</span></p>
-          <p><b id="minutos">00</b><span>minutos</span></p>
-          <p><b id="segundos">00</b><span>segundos</span></p>
-        </div>
-        <p class="chegou" id="chegou" hidden>É hoje! Te vejo no Brás às 14h.</p>
+    <section class="carrossel carrossel-dia" aria-label="Fotos do dia 22/12">
+      <ul class="trilho" tabindex="0" aria-label="Fotos do dia">
+        <li><picture><source type="image/webp" srcset="assets/img/dia/1.webp"><img src="assets/img/dia/1.jpg" width="1080" height="1920" alt="Entrada do sebo com mesas de livros na calçada e um grande retrato em tecido" fetchpriority="high" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/2.webp"><img src="assets/img/dia/2.jpg" width="1080" height="1920" alt="Maria Luiza de perfil, folheando um livro de capa azul entre as estantes" loading="lazy" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/3.webp"><img src="assets/img/dia/3.jpg" width="1080" height="1920" alt="Maria Luiza sorrindo com o livro de capa azul aberto nas mãos" loading="lazy" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/4.webp"><img src="assets/img/dia/4.jpg" width="1080" height="1920" alt="Maria Luiza com o rosto meio escondido atrás do livro" loading="lazy" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/5.webp"><img src="assets/img/dia/5.jpg" width="1080" height="1920" alt="Mãos segurando um CD em frente às pilhas de livros do sebo" loading="lazy" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/6.webp"><img src="assets/img/dia/6.jpg" width="1080" height="1920" alt="Mão com pulseira de pingentes passando pelos discos de vinil" loading="lazy" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/7.webp"><img src="assets/img/dia/7.jpg" width="1080" height="1920" alt="Detalhe de uma tatuagem de flores em traço vermelho no braço" loading="lazy" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/8.webp"><img src="assets/img/dia/8.jpg" width="1080" height="1920" alt="Maria Luiza garimpando livros, com a porta do sebo iluminada ao fundo" loading="lazy" decoding="async"></picture></li>
+        <li><picture><source type="image/webp" srcset="assets/img/dia/9.webp"><img src="assets/img/dia/9.jpg" width="1080" height="1920" alt="João Luz olhando para a câmera com uma revista aberta nas mãos" loading="lazy" decoding="async"></picture></li>
+      </ul>
+      <button class="volta seta-ant" type="button" aria-label="Foto anterior" disabled><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+      <button class="volta seta-prox" type="button" aria-label="Próxima foto"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+      <div class="pontos" aria-hidden="true"><i class="ativo"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
 
-        <a class="botao" id="agenda" href="https://calendar.google.com/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></svg><span>Save the date</span><span class="bola"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></a>
-        <p class="agenda-nota">Terça, 22/12, às 14h, na Estação Brás.<br>Abre no Google Agenda.</p>
-      </div>
-    </div>
-    <a class="voltar" href="index.html">Rever a jornada</a>
+    <a class="voltar" href="index.html">Rever o roteiro original</a>
     <p class="frase-final">tudo vai dar certo</p>
   </main>
 
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/countdown.js"></script>
+  <script src="assets/js/dia.js"></script>
 </body>
 </html>
